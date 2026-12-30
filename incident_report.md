@@ -39,9 +39,9 @@ index="soc_lab" "Failed password" | stats count
   - **Trigger Mode:** `Once`
   - **Action:** `Add to Triggered Alerts` (Severity: `High`)
   - **Permissions:** `Private` (Owned by `abuzar`)
+![Data Ingestion Verification](01_data_ingestion.png)
 
 ![Detection Evidence](02_failed_login_count.png)
-
 
 ![Alert Rule Evidence](03_alert_rule.png)
 
