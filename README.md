@@ -36,6 +36,7 @@ In an enterprise SOC environment, analysts rely on SIEM (Security Information an
    ```spl
    index="soc_lab"
    ```
+   ![Data Ingestion Verification](01_data_ingestion.png)
 
 ### Phase 2: Detection Query and Analysis
 To detect potential SSH brute-force activity, the following SPL query was executed to filter for failed password authentication events and compute the total count:
