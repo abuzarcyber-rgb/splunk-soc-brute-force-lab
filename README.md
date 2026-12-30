@@ -55,7 +55,7 @@ index="soc_lab" "Failed password" | stats count
 > **[SCREENSHOT PLACEHOLDER 1]**  
 > Add **`02_failed_login_count.png`** here (showing the SPL query `index="soc_lab" "Failed password" | stats count`, time range set to `All time`, and the `Statistics` table displaying `count = 5`).
 
-![Failed Login Count](screenshots/02_failed_login_count.png)
+![Failed Login Count](02_failed_login_count.png)
 
 ### Phase 3: Automated Alert Rule Configuration
 To automate continuous monitoring, the detection query was saved as a **Scheduled Alert** in Splunk Enterprise.
@@ -72,7 +72,7 @@ To automate continuous monitoring, the detection query was saved as a **Schedule
 > **[SCREENSHOT PLACEHOLDER 2]**  
 > Add **`03_alert_rule.png`** here (showing the saved Alert Details page for `Brute Force Attempt - Multiple Failed Logins` with `Enabled: Yes`, `Scheduled`, `Number of Results > 0`, and `Add to Triggered Alerts`).
 
-![Alert Rule Configuration](screenshots/03_alert_rule.png)
+![Alert Rule Configuration](03_alert_rule.png)
 
 ---
 
