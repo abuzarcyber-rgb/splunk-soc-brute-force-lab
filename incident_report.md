@@ -40,11 +40,11 @@ index="soc_lab" "Failed password" | stats count
   - **Action:** `Add to Triggered Alerts` (Severity: `High`)
   - **Permissions:** `Private` (Owned by `abuzar`)
 
-> **[SCREENSHOT PLACEHOLDER 1 — Detection Evidence]**  
-> Insert **`02_failed_login_count.png`** here to show the SPL query, `All time` range, and `count = 5` output in the Statistics tab.
+![Detection Evidence](02_failed_login_count.png)
 
-> **[SCREENSHOT PLACEHOLDER 2 — Alert Rule Evidence]**  
-> Insert **`03_alert_rule.png`** here to show the saved Alert Details page confirming the scheduled rule, trigger condition, and `Add to Triggered Alerts` action.
+
+![Alert Rule Evidence](03_alert_rule.png)
+
 
 ---
 
